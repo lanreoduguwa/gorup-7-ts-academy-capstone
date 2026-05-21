@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Inter", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.section-rolldown {
+  animation: section-rolldown 1s ease;
+}
+
+@keyframes section-rolldown {
+  0% {
+    opacity: 0.5;
+    transform: translateY(28px);
+    box-shadow: 0 0 0 rgba(33, 84, 187, 0);
+  }
+
+  45% {
+    opacity: 1;
+    transform: translateY(0);
+    box-shadow: 0 18px 45px rgba(33, 84, 187, 0.14);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    box-shadow: 0 0 0 rgba(33, 84, 187, 0);
+  }
+}
